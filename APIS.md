@@ -1,1 +1,0 @@
-GET Get Endpoint Settings
